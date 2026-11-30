@@ -1,0 +1,31 @@
+{
+  "nombre": "Santo Tomás",
+  "nota": "VALORES PROVISIONALES. Reemplazar colores, logos y normas con los del manual de marca oficial.",
+  "colores": [
+    { "id": "primario", "nombre": "Primario", "hex": "#1f6f78", "uso": "Títulos, botones y elementos principales." },
+    { "id": "secundario", "nombre": "Secundario", "hex": "#0b3b4f", "uso": "Fondos oscuros y textos destacados." },
+    { "id": "acento-1", "nombre": "Acento cálido", "hex": "#b7791f", "uso": "Llamados de atención, cifras clave." },
+    { "id": "acento-2", "nombre": "Acento violeta", "hex": "#7a3e8e", "uso": "Categorías secundarias en gráficos." },
+    { "id": "neutro", "nombre": "Neutro", "hex": "#5d686c", "uso": "Textos secundarios y bordes." }
+  ],
+  "tipografias": [
+    { "uso": "Textos y títulos", "familia": "IBM Plex Sans", "alternativa": "Segoe UI" },
+    { "uso": "Cifras y datos", "familia": "IBM Plex Mono", "alternativa": "Consolas" }
+  ],
+  "entidades": ["Santo Tomás", "UST", "IP", "CFT"],
+  "logos": [
+    { "id": "st-h-color", "nombre": "Santo Tomás horizontal", "entidad": "Santo Tomás", "version": "color", "orientacion": "horizontal", "fondo": "claro", "archivo": "marca/logos/santo-tomas-horizontal-color.svg" },
+    { "id": "st-h-negativo", "nombre": "Santo Tomás horizontal negativo", "entidad": "Santo Tomás", "version": "negativo", "orientacion": "horizontal", "fondo": "oscuro", "archivo": "marca/logos/santo-tomas-horizontal-negativo.svg" },
+    { "id": "st-h-mono", "nombre": "Santo Tomás horizontal monocromo", "entidad": "Santo Tomás", "version": "monocromo", "orientacion": "horizontal", "fondo": "claro", "archivo": "marca/logos/santo-tomas-horizontal-monocromo.svg" },
+    { "id": "st-v-color", "nombre": "Santo Tomás vertical", "entidad": "Santo Tomás", "version": "color", "orientacion": "vertical", "fondo": "claro", "archivo": "marca/logos/santo-tomas-vertical-color.svg" },
+    { "id": "ust-color", "nombre": "Universidad Santo Tomás", "entidad": "UST", "version": "color", "orientacion": "horizontal", "fondo": "claro", "archivo": "marca/logos/ust-horizontal-color.svg" },
+    { "id": "ip-color", "nombre": "Instituto Profesional", "entidad": "IP", "version": "color", "orientacion": "horizontal", "fondo": "claro", "archivo": "marca/logos/ip-horizontal-color.svg" },
+    { "id": "cft-color", "nombre": "Centro de Formación Técnica", "entidad": "CFT", "version": "color", "orientacion": "horizontal", "fondo": "claro", "archivo": "marca/logos/cft-horizontal-color.svg" }
+  ],
+  "normas": [
+    "Respeta el área de resguardo alrededor del logo: no pongas texto ni imágenes encima.",
+    "Usa la versión negativa solo sobre fondos oscuros o el color primario.",
+    "No deformes, rotes ni cambies los colores del logo.",
+    "Tamaño mínimo sugerido: 25 mm o 120 px de ancho."
+  ]
+}

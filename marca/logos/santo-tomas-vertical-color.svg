@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+  <!-- LOGO PROVISIONAL: reemplazar por el archivo oficial del manual de marca -->
+  <rect x="4" y="4" width="252" height="252" rx="10" fill="none" stroke="#1f6f78" stroke-width="2" stroke-dasharray="8 6" opacity=".5"/>
+  <rect x="85" y="34" width="90" height="90" rx="18" fill="#1f6f78"/>
+  <path d="M112 60h36M130 60v42" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <text x="130" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f6f78">SANTO TOMÁS</text>
+  <text x="130" y="204" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f6f78" opacity=".75">logo provisional</text>
+</svg>

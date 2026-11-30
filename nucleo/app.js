@@ -101,6 +101,8 @@ function construirNav() {
     );
   }
   nav.append(el('p', { class: 'nav-vacio', id: 'nav-sin-resultados', hidden: true }, 'Sin resultados.'));
+  const pie = $('.lateral-pie');
+  if (pie && SITIO.version && !$('.version', pie)) pie.append(el('span', { class: 'version mono' }, 'v' + SITIO.version));
 }
 
 function marcarActivo(ruta) {
@@ -371,11 +373,11 @@ function mostrarAcerca() {
       el('li', {}, 'La página es accesible con el enlace: no publiques en ella datos personales.')),
     el('h3', {}, 'Mantención'),
     el('ul', {},
-      el('li', {}, 'Los colores, logos y normas de marca viven en marca/marca.json.'),
+      el('li', {}, 'Los colores institucionales y los logos viven en marca/marca.json y marca/logos/.'),
       el('li', {}, 'Cada herramienta es una carpeta dentro de herramientas/, con su manifiesto.js.'),
       el('li', {}, 'La guía para agregar herramientas está en docs/AGREGAR-HERRAMIENTA.md del repositorio.')),
     el('p', {}, SITIO.equipo + (SITIO.contacto ? ' · ' + SITIO.contacto : '')),
-    el('p', { class: 'mono', style: { fontSize: '.8rem' } }, `${estado.herramientas.length} herramientas cargadas`)));
+    el('p', { class: 'mono', style: { fontSize: '.8rem' } }, `Versión ${SITIO.version || '—'} · ${estado.herramientas.length} herramientas cargadas`)));
 }
 
 iniciar().catch((e) => {

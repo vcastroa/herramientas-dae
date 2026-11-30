@@ -109,19 +109,22 @@ export function descargar(nombre, contenido, tipo = 'text/plain;charset=utf-8') 
  * Control segmentado (grupo de botones excluyentes).
  * opciones: [{ valor, etiqueta }], alCambiar(valor)
  */
-export function segmentado(opciones, valorInicial, alCambiar, { columnas = 3, etiqueta = '' } = {}) {
+export function segmentado(opciones, valorInicial, alCambiar, { columnas = 3, etiqueta = '', deshabilitado = null } = {}) {
   const cont = el('div', { class: 'seg', role: 'group', 'aria-label': etiqueta, style: { '--cols': Math.min(columnas, opciones.length) } });
-  const botones = opciones.map((o) =>
-    el('button', {
+  const botones = opciones.map((o) => {
+    const motivo = deshabilitado ? deshabilitado(o.valor) : null; // texto que explica por qué no se puede
+    return el('button', {
       type: 'button',
+      disabled: !!motivo,
+      title: motivo || null,
       'aria-pressed': String(o.valor === valorInicial),
       onclick: () => {
         botones.forEach((b) => b.setAttribute('aria-pressed', 'false'));
         btnPorValor.get(o.valor).setAttribute('aria-pressed', 'true');
         alCambiar(o.valor);
       },
-    }, o.etiqueta)
-  );
+    }, o.etiqueta);
+  });
   const btnPorValor = new Map(opciones.map((o, i) => [o.valor, botones[i]]));
   cont.append(...botones);
   return cont;

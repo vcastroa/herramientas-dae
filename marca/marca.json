@@ -1,7 +1,6 @@
 {
  "nombre": "Santo Tomás",
  "fuente": "Brandbook Santo Tomás · Dirección de Marketing · enero 2020",
- "brandbook": "",
  "instituciones": [
   {
    "id": "st",
@@ -726,374 +725,188 @@
    ]
   }
  ],
- "tipografias": [
-  {
-   "familia": "Arial",
-   "uso": "Piezas digitales y documentos internos",
-   "detalle": "Páginas web, banners, mailings, pop-ups y documentos de Word, PowerPoint y Excel. En estos soportes no se permite otra tipografía.",
-   "pesos": [
-    "Regular",
-    "Italic",
-    "Bold",
-    "Bold Italic"
-   ],
-   "css": "Arial, Helvetica, sans-serif",
-   "disponible": true
-  },
-  {
-   "familia": "DIN Next LT Pro",
-   "uso": "Piezas gráficas",
-   "detalle": "Folletería y campañas. Bold, Heavy y Black para títulos y destacados; Ultra Light, Light, Medium y Regular para bajadas y textos largos.",
-   "pesos": [
-    "Ultra Light",
-    "Light",
-    "Regular",
-    "Medium",
-    "Bold",
-    "Heavy",
-    "Black",
-    "y sus versiones Condensed"
-   ],
-   "css": "'DIN Next LT Pro', 'DIN Next', sans-serif",
-   "disponible": false
-  },
-  {
-   "familia": "Helvetica Bold",
-   "uso": "Submarcas y marcas internas",
-   "detalle": "Para construir marcas internas o asociadas, como la de la DAE.",
-   "pesos": [
-    "Bold"
-   ],
-   "css": "Helvetica, Arial, sans-serif",
-   "disponible": true
-  }
- ],
  "tamanoMinimo": {
   "mm": 22,
   "px": 83
  },
- "normas": [
-  {
-   "id": "area",
-   "titulo": "Área autónoma",
-   "texto": "Alrededor del logo debe quedar un espacio libre de cualquier otro elemento. El módulo es la altura de la letra S del logotipo (en UST, el ancho de la palabra SANTO)."
+ "logos": {
+  "grupos": [
+   {
+    "id": "institucionales",
+    "nombre": "Institucionales"
+   },
+   {
+    "id": "dae",
+    "nombre": "DAE"
+   },
+   {
+    "id": "pbsm",
+    "nombre": "PBSM"
+   }
+  ],
+  "colores": {
+   "color": null,
+   "blanco": "#FFFFFF",
+   "negro": "#000000"
   },
-  {
-   "id": "minimo",
-   "titulo": "Tamaño mínimo",
-   "texto": "22 mm de ancho en impresos y 83 px en soportes digitales. No hay tamaño máximo."
+  "fondos": {
+   "sin": null,
+   "blanco": "#FFFFFF",
+   "negro": "#000000",
+   "verde": "#284639"
   },
-  {
-   "id": "calado",
-   "titulo": "Sobre fondos de color",
-   "texto": "Siempre se usa la versión calada en blanco, que tiene un isotipo propio. Nunca se pone el isotipo de la versión oficial sobre un fondo de color."
+  "permitidos": {
+   "color": [
+    "sin",
+    "blanco"
+   ],
+   "blanco": [
+    "sin",
+    "negro",
+    "verde"
+   ],
+   "negro": [
+    "sin",
+    "blanco"
+   ]
   },
-  {
-   "id": "horizontal",
-   "titulo": "Versión horizontal",
-   "texto": "Es una versión especial: se usa solo cuando, por producción o por tamaño, la versión principal no funciona bien."
+  "pdf": {
+   "verticalAltoMm": 100,
+   "horizontalAnchoMm": 150
   },
-  {
-   "id": "grises",
-   "titulo": "Una tinta",
-   "texto": "Cuando no se puede imprimir en el color corporativo y el fondo es blanco o claro, el logo va solo en negro 100 %."
-  },
-  {
-   "id": "cuadro",
-   "titulo": "Sobre fotos o fondos con ruido",
-   "texto": "Se pone un cuadro bajo el logo, solo en verde corporativo, negro o blanco, y respetando como mínimo el área autónoma."
-  },
-  {
-   "id": "favicon",
-   "titulo": "Favicon",
-   "texto": "La sigla (ST, UST, IP) en verde corporativo, dentro de un cuadrado de negro al 10 %."
-  },
-  {
-   "id": "diagonal",
-   "titulo": "Estilo gráfico",
-   "texto": "La diagonal, que viene de la montaña del concepto Sherpa, acompaña a los colores corporativos en las piezas y en las submarcas."
-  }
- ],
- "usosIncorrectos": [
-  "Reagrupar los elementos en otro orden",
-  "Modificar el color",
-  "Torcer o deformar",
-  "Usar la versión de isotipo incorrecta",
-  "Modificar la proporción de los elementos",
-  "Expandir o condensar",
-  "Cambiar la diagramación",
-  "Aplicar sobre fondos con mucho ruido"
- ],
- "logos": [
-  {
-   "id": "st-vertical-color",
-   "institucion": "st",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "color",
-   "archivo": "marca/logos/st-vertical-color.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "st-vertical-calado",
-   "institucion": "st",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "calado",
-   "archivo": "marca/logos/st-vertical-calado.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "st-vertical-negro",
-   "institucion": "st",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "negro",
-   "archivo": "marca/logos/st-vertical-negro.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "st-horizontal-color",
-   "institucion": "st",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/st-horizontal-color.svg",
-   "modulo": 0.34
-  },
-  {
-   "id": "st-horizontal-calado",
-   "institucion": "st",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "calado",
-   "archivo": "marca/logos/st-horizontal-calado.svg",
-   "modulo": 0.34
-  },
-  {
-   "id": "dae-st",
-   "institucion": "st",
-   "submarca": "dae",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/dae-st-horizontal-color.svg",
-   "modulo": 0.27
-  },
-  {
-   "id": "ust-vertical-color",
-   "institucion": "ust",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "color",
-   "archivo": "marca/logos/ust-vertical-color.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "ust-vertical-calado",
-   "institucion": "ust",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "calado",
-   "archivo": "marca/logos/ust-vertical-calado.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "ust-vertical-negro",
-   "institucion": "ust",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "negro",
-   "archivo": "marca/logos/ust-vertical-negro.svg",
-   "modulo": 0.17
-  },
-  {
-   "id": "ust-horizontal-color",
-   "institucion": "ust",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/ust-horizontal-color.svg",
-   "modulo": 0.3
-  },
-  {
-   "id": "ust-horizontal-calado",
-   "institucion": "ust",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "calado",
-   "archivo": "marca/logos/ust-horizontal-calado.svg",
-   "modulo": 0.3
-  },
-  {
-   "id": "dae-ust",
-   "institucion": "ust",
-   "submarca": "dae",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/dae-ust-horizontal-color.svg",
-   "modulo": 0.25
-  },
-  {
-   "id": "ip-vertical-color",
-   "institucion": "ip",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "color",
-   "archivo": "marca/logos/ip-vertical-color.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "ip-vertical-calado",
-   "institucion": "ip",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "calado",
-   "archivo": "marca/logos/ip-vertical-calado.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "ip-vertical-negro",
-   "institucion": "ip",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "negro",
-   "archivo": "marca/logos/ip-vertical-negro.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "ip-horizontal-color",
-   "institucion": "ip",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/ip-horizontal-color.svg",
-   "modulo": 0.31
-  },
-  {
-   "id": "ip-horizontal-calado",
-   "institucion": "ip",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "calado",
-   "archivo": "marca/logos/ip-horizontal-calado.svg",
-   "modulo": 0.31
-  },
-  {
-   "id": "dae-ip",
-   "institucion": "ip",
-   "submarca": "dae",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/dae-ip-horizontal-color.svg",
-   "modulo": 0.22
-  },
-  {
-   "id": "cft-vertical-color",
-   "institucion": "cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "color",
-   "archivo": "marca/logos/cft-vertical-color.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "cft-vertical-calado",
-   "institucion": "cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "calado",
-   "archivo": "marca/logos/cft-vertical-calado.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "cft-vertical-negro",
-   "institucion": "cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "negro",
-   "archivo": "marca/logos/cft-vertical-negro.svg",
-   "modulo": 0.15
-  },
-  {
-   "id": "cft-horizontal-color",
-   "institucion": "cft",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/cft-horizontal-color.svg",
-   "modulo": 0.31
-  },
-  {
-   "id": "cft-horizontal-calado",
-   "institucion": "cft",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "calado",
-   "archivo": "marca/logos/cft-horizontal-calado.svg",
-   "modulo": 0.31
-  },
-  {
-   "id": "dae-cft",
-   "institucion": "cft",
-   "submarca": "dae",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/dae-cft-horizontal-color.svg",
-   "modulo": 0.22
-  },
-  {
-   "id": "ip-cft-vertical-color",
-   "institucion": "ip-cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "color",
-   "archivo": "marca/logos/ip-cft-vertical-color.svg",
-   "modulo": 0.14
-  },
-  {
-   "id": "ip-cft-vertical-calado",
-   "institucion": "ip-cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "calado",
-   "archivo": "marca/logos/ip-cft-vertical-calado.svg",
-   "modulo": 0.14
-  },
-  {
-   "id": "ip-cft-vertical-negro",
-   "institucion": "ip-cft",
-   "submarca": "institucional",
-   "orientacion": "vertical",
-   "version": "negro",
-   "archivo": "marca/logos/ip-cft-vertical-negro.svg",
-   "modulo": 0.14
-  },
-  {
-   "id": "ip-cft-horizontal-color",
-   "institucion": "ip-cft",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/ip-cft-horizontal-color.svg",
-   "modulo": 0.28
-  },
-  {
-   "id": "ip-cft-horizontal-calado",
-   "institucion": "ip-cft",
-   "submarca": "institucional",
-   "orientacion": "horizontal",
-   "version": "calado",
-   "archivo": "marca/logos/ip-cft-horizontal-calado.svg",
-   "modulo": 0.28
-  },
-  {
-   "id": "dae-ip-cft",
-   "institucion": "ip-cft",
-   "submarca": "dae",
-   "orientacion": "horizontal",
-   "version": "color",
-   "archivo": "marca/logos/dae-ip-cft-horizontal-color.svg",
-   "modulo": 0.21
-  }
- ]
+  "lista": [
+   {
+    "id": "st",
+    "grupo": "institucionales",
+    "nombre": "Santo Tomás",
+    "sigla": "ST",
+    "tipo": "vector",
+    "orientaciones": {
+     "vertical": {
+      "base": "marca/logos/st-vertical.svg",
+      "calado": "marca/logos/st-vertical-calado.svg",
+      "modulo": 0.17
+     },
+     "horizontal": {
+      "base": "marca/logos/st-horizontal.svg",
+      "calado": "marca/logos/st-horizontal-calado.svg",
+      "modulo": 0.34
+     }
+    }
+   },
+   {
+    "id": "ust",
+    "grupo": "institucionales",
+    "nombre": "Universidad Santo Tomás",
+    "sigla": "UST",
+    "tipo": "vector",
+    "orientaciones": {
+     "vertical": {
+      "base": "marca/logos/ust-vertical.svg",
+      "calado": "marca/logos/ust-vertical-calado.svg",
+      "modulo": 0.17
+     },
+     "horizontal": {
+      "base": "marca/logos/ust-horizontal.svg",
+      "calado": "marca/logos/ust-horizontal-calado.svg",
+      "modulo": 0.3
+     }
+    }
+   },
+   {
+    "id": "ip",
+    "grupo": "institucionales",
+    "nombre": "Instituto Profesional",
+    "sigla": "IP",
+    "tipo": "vector",
+    "orientaciones": {
+     "vertical": {
+      "base": "marca/logos/ip-vertical.svg",
+      "calado": "marca/logos/ip-vertical-calado.svg",
+      "modulo": 0.15
+     },
+     "horizontal": {
+      "base": "marca/logos/ip-horizontal.svg",
+      "calado": "marca/logos/ip-horizontal-calado.svg",
+      "modulo": 0.31
+     }
+    }
+   },
+   {
+    "id": "cft",
+    "grupo": "institucionales",
+    "nombre": "Centro de Formación Técnica",
+    "sigla": "CFT",
+    "tipo": "vector",
+    "orientaciones": {
+     "vertical": {
+      "base": "marca/logos/cft-vertical.svg",
+      "calado": "marca/logos/cft-vertical-calado.svg",
+      "modulo": 0.15
+     },
+     "horizontal": {
+      "base": "marca/logos/cft-horizontal.svg",
+      "calado": "marca/logos/cft-horizontal-calado.svg",
+      "modulo": 0.31
+     }
+    }
+   },
+   {
+    "id": "ip-cft",
+    "grupo": "institucionales",
+    "nombre": "IP y CFT",
+    "sigla": "IP-CFT",
+    "tipo": "vector",
+    "orientaciones": {
+     "vertical": {
+      "base": "marca/logos/ip-cft-vertical.svg",
+      "calado": "marca/logos/ip-cft-vertical-calado.svg",
+      "modulo": 0.14
+     },
+     "horizontal": {
+      "base": "marca/logos/ip-cft-horizontal.svg",
+      "calado": "marca/logos/ip-cft-horizontal-calado.svg",
+      "modulo": 0.28
+     }
+    }
+   },
+   {
+    "id": "dae",
+    "grupo": "dae",
+    "nombre": "Dirección de Asuntos Estudiantiles",
+    "sigla": "DAE",
+    "tipo": "vector",
+    "orientaciones": {
+     "horizontal": {
+      "base": "marca/logos/dae.svg",
+      "modulo": 0.27
+     }
+    }
+   },
+   {
+    "id": "pbsm",
+    "grupo": "pbsm",
+    "nombre": "Programa de Bienestar y Salud Mental",
+    "sigla": "PBSM",
+    "tipo": "imagen",
+    "versiones": [
+     "color"
+    ],
+    "fondos": [
+     "sin",
+     "blanco"
+    ],
+    "orientaciones": {
+     "horizontal": {
+      "base": "marca/logos/pbsm.png",
+      "modulo": 0.1
+     }
+    },
+    "nota": "Solo existe en PNG y a color. Para versiones en blanco o negro, o un PDF vectorial, hay que pedir el archivo vectorial a quien lo diseñó.",
+    "pdf": {
+     "altoMm": 100
+    }
+   }
+  ]
+ }
 }

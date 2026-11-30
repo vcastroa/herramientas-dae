@@ -12,13 +12,15 @@ nucleo/
   app.js                   Enrutador, menú, búsqueda, carga de herramientas
   ui.js                    Ayudas de interfaz: el(), íconos, copiar, descargar, controles
   color.js                 Conversión de color (OKLCH) y contraste WCAG
-  marca.js                 Lee marca/marca.json y aplica el color primario al sitio
+  marca.js                 Lee marca/marca.json
+  vendor/                  Librerías externas incluidas (jsPDF, svg2pdf.js) para generar PDF
 marca/
-  marca.json               ÚNICA fuente de colores, tipografías, logos y normas (del brandbook 2020)
-  logos/                   Logos oficiales en SVG (vectoriales, recortados, fondo transparente)
+  marca.json               Colores institucionales (brandbook 2020) y configuración de logos
+  logos/                   Un archivo base por logo (SVG vectorial; PBSM en PNG) + calados oficiales
 herramientas/
   registro.js              Lista de herramientas y categorías  ← se edita al agregar una
   <categoría>/<id>/        Una carpeta por herramienta, con su manifiesto.js
+CHANGELOG.md               Historial de versiones del sitio
 docs/
   AGREGAR-HERRAMIENTA.md   Guía paso a paso para sumar herramientas
   ACTUALIZAR-EN-GITHUB.md  Cómo subir versiones nuevas o hacer cambios chicos
@@ -53,9 +55,8 @@ El sitio lleva `noindex` para que no aparezca en buscadores, pero cualquiera con
 |---|---|
 | Cambiar los colores de la interfaz del sitio | `estilos/base.css` (bloques `data-tema="claro"` y `"oscuro"`) |
 | Corregir un color institucional, de área o de facultad | `marca/marca.json` → `instituciones` |
-| Agregar o reemplazar un logo | Copio el SVG a `marca/logos/` y lo agrego a `logos` en `marca/marca.json` |
-| Cambiar una norma o texto de la guía | `marca/marca.json` → `normas`, `usosIncorrectos`, `tipografias` |
-| Enlazar el brandbook en PDF | Subo el PDF, por ejemplo `marca/brandbook.pdf`, y pongo esa ruta en `brandbook` en `marca/marca.json` |
+| Agregar o reemplazar un logo | Copio el archivo base a `marca/logos/` y lo agrego a `logos.lista` en `marca/marca.json` |
+| Publicar una versión nueva | Subo `SITIO.version` en `herramientas/registro.js` y anoto los cambios en `CHANGELOG.md` |
 | Agregar una herramienta | `herramientas/<categoría>/<id>/` + una línea en `herramientas/registro.js` |
 | Destacar una herramienta en el inicio | `DESTACADAS` en `herramientas/registro.js` |
 | Cambiar el color de una categoría | `color` (1, 2 o 3) en `CATEGORIAS` de `herramientas/registro.js` |
@@ -64,14 +65,19 @@ Cómo publicar estos cambios: `docs/ACTUALIZAR-EN-GITHUB.md`.
 
 ### Formato de un logo en `marca.json`
 
+Los logos viven en `logos.lista`. Cada uno tiene **un archivo base** por orientación, y la herramienta genera el resto:
+
 ```json
-{ "id": "ust-vertical-calado", "institucion": "ust", "submarca": "institucional",
-  "orientacion": "vertical", "version": "calado",
-  "archivo": "marca/logos/ust-vertical-calado.svg", "modulo": 0.17 }
+{ "id": "ust", "grupo": "institucionales", "nombre": "Universidad Santo Tomás", "sigla": "UST", "tipo": "vector",
+  "orientaciones": {
+    "vertical":   { "base": "marca/logos/ust-vertical.svg",   "calado": "marca/logos/ust-vertical-calado.svg",   "modulo": 0.17 },
+    "horizontal": { "base": "marca/logos/ust-horizontal.svg", "calado": "marca/logos/ust-horizontal-calado.svg", "modulo": 0.30 } } }
 ```
 
-- `version`: `color` (fondos claros), `calado` (blanco, para fondos oscuros o de color) o `negro` (una tinta).
-- `submarca`: `institucional` o `dae`.
-- `modulo`: tamaño del área autónoma como fracción de la altura del logo. Es una medición aproximada de la altura de la S del logotipo; se puede ajustar.
+- `grupo`: `institucionales`, `dae` o `pbsm` (los grupos se definen en `logos.grupos`).
+- `tipo`: `vector` (SVG; permite blanco, negro, PDF vectorial y SVG) o `imagen` (PNG; solo lo que indiquen `versiones` y `fondos`).
+- `calado`: opcional. Si existe, la versión blanca usa ese archivo. Los institucionales lo necesitan porque el brandbook exige un isotipo calado propio. Si no existe, el blanco se obtiene recoloreando la base, como en el DAE.
+- `modulo`: área autónoma como fracción de la altura del logo (altura aproximada de la S del logotipo).
+- Las combinaciones permitidas de versión y fondo están en `logos.permitidos`, y el tamaño del PDF en `logos.pdf`.
 
-Los SVG se obtuvieron de los PDF vectoriales de la carpeta oficial *LOGOS_CORPORATIVOS_ST* y *LOGOS DAE_2020*: no fueron redibujados.
+Los SVG se obtuvieron de los PDF vectoriales oficiales (*Logos base*): no fueron redibujados.

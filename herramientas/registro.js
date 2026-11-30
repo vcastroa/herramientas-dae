@@ -7,6 +7,7 @@
 
 export const SITIO = {
   nombre: 'dae.bot',
+  version: '0.03', // subir en cada actualización y anotar el cambio en CHANGELOG.md
   titulo: 'Herramientas de la DAE',
   bajada: 'Reportes, presupuesto, marca y calculadoras para el trabajo diario del equipo. Sin instalar nada.',
   equipo: 'DAE Nacional · Santo Tomás',
@@ -25,10 +26,9 @@ export const CATEGORIAS = [
 // Rutas (relativas a esta carpeta) de cada herramienta. El orden define el menú.
 export const HERRAMIENTAS = [
   'marca/logos',
-  'marca/guia',
   'marca/paletas',
   'calculadoras/dias-compensatorios',
 ];
 
 // Ids que aparecen como destacadas en el inicio.
-export const DESTACADAS = ['logos', 'guia-marca', 'dias-compensatorios'];
+export const DESTACADAS = ['logos', 'paletas', 'dias-compensatorios'];

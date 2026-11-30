@@ -2,7 +2,7 @@
 // La paleta de la interfaz del sitio es independiente y vive en estilos/base.css.
 import { slug } from './ui.js';
 
-const VACIA = { nombre: '', instituciones: [], colores: [], tipografias: [], logos: [], normas: [], usosIncorrectos: [] };
+const VACIA = { nombre: '', instituciones: [], colores: [], logos: { grupos: [], lista: [] } };
 
 export async function cargarMarca(url) {
   try {

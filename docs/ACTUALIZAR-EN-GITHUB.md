@@ -21,7 +21,7 @@ Hay dos caminos. **GitHub Desktop** es el recomendado para reemplazar muchos arc
    - En Windows, para ver la carpeta oculta: Explorador → *Vista* → *Mostrar* → *Elementos ocultos*. No la borres: ahí vive el historial.
 5. Copia **el contenido** de la carpeta descomprimida (index.html, estilos, nucleo, herramientas, marca, docs…) dentro de la carpeta del repositorio.
 6. Vuelve a GitHub Desktop: a la izquierda aparecen todos los archivos nuevos, modificados y eliminados. Revisa que tenga sentido.
-7. Abajo a la izquierda, en *Summary*, escribe qué cambió, por ejemplo *Generador de logos y guía de marca*, y presiona **Commit to main**.
+7. Abajo a la izquierda, escribe un nombre en *Summary* y el detalle en *Description*, siguiendo el formato `v0.0X: qué cambió` (ver *Nombres de versión*, más abajo). Luego presiona **Commit to main**.
 8. Presiona **Push origin** (arriba).
 9. Espera uno o dos minutos y recarga el sitio con **Ctrl + F5**, para que el navegador no muestre la versión guardada.
 
@@ -52,3 +52,11 @@ Si algo sale mal, cada commit queda en la pestaña *History* y se puede revertir
 - Pestaña **Actions** del repositorio: el último despliegue (*pages build and deployment*) debe aparecer con un check verde.
 - Si el sitio se ve en blanco, abre la consola del navegador (F12 → *Console*): suele indicar qué archivo falta o tiene un error.
 - `marca/marca.json` debe seguir siendo JSON válido. Si se edita a mano, revisa que no falten comas ni comillas, por ejemplo pegándolo en <https://jsonlint.com>.
+
+---
+
+## Nombres de versión
+
+- Cada actualización sube la versión: v0.03, v0.04… El número está en `SITIO.version` (`herramientas/registro.js`) y el detalle en `CHANGELOG.md`.
+- **Summary** (título del commit): `v0.03: Generador de logos rediseñado`. Corto, con el número primero.
+- **Description**: los cambios en viñetas, que es lo mismo que se anota en el CHANGELOG.

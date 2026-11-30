@@ -1,10 +1,10 @@
 export default {
   id: 'logos',
   nombre: 'Generador de logos',
-  descripcion: 'Elige institución, submarca y fondo: la herramienta aplica la versión correcta del brandbook y el área autónoma, y exporta en PNG o SVG.',
+  descripcion: 'Logos institucionales, DAE y PBSM en color, blanco o negro, con o sin fondo, y con el área autónoma del manual. Descarga en PNG, JPG, PDF o SVG.',
   categoria: 'marca',
   icono: 'imagen',
-  etiquetas: ['logo', 'logotipo', 'imagotipo', 'marca', 'ust', 'ip', 'cft', 'dae', 'calado', 'svg', 'png', 'descargar'],
+  etiquetas: ['logo', 'logotipo', 'imagotipo', 'marca', 'ust', 'ip', 'cft', 'dae', 'pbsm', 'bienestar', 'calado', 'blanco', 'negro', 'svg', 'png', 'jpg', 'pdf', 'descargar'],
   tipo: 'modulo',
   modulo: 'herramienta.js',
   responsable: 'Vicente',

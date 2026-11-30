@@ -1,6 +1,6 @@
 {
  "nombre": "Santo Tomás",
- "fuente": "Brandbook Santo Tomás · Dirección de Marketing · enero 2020",
+ "fuente": "Brandbook Santo Tomás 2020 y Manual Gráfico Experiencia Tomasina 2026",
  "instituciones": [
   {
    "id": "st",
@@ -20,7 +20,8 @@
       70,
       58
      ],
-     "hex": "#28463A"
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
     }
    ],
    "complementarios": [
@@ -34,12 +35,12 @@
       0
      ],
      "rgb": [
-      183,
-      191,
-      16
+      13,
+      177,
+      75
      ],
-     "hex": "#B7BF10",
-     "nota": "El brandbook asigna Pantone 361 C y CMYK 80/0/100/0 (un verde intenso), pero el RGB y el HEX indicados (#B7BF10) son los del lima 583 C. Confirmar con Marketing."
+     "hex": "#0DB14B",
+     "fuente": "HEX según el Manual Experiencia Tomasina (2026), que coincide con el CMYK 80/0/100/0 del Pantone 361 C. El brandbook 2020 traía por error #B7BF10."
     }
    ],
    "areasTitulo": null,
@@ -64,7 +65,8 @@
       70,
       58
      ],
-     "hex": "#28463A"
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
     }
    ],
    "complementarios": [
@@ -221,7 +223,8 @@
       70,
       58
      ],
-     "hex": "#28463A"
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
     }
    ],
    "complementarios": [
@@ -239,7 +242,7 @@
       165,
       199
      ],
-     "hex": "#00A5C7"
+     "hex": "#00A5C8"
     },
     {
      "nombre": "Azul cielo",
@@ -256,6 +259,22 @@
       231
      ],
      "hex": "#69B3E7"
+    },
+    {
+     "nombre": "Azul acero",
+     "pantone": "5405 C",
+     "cmyk": [
+      68,
+      35,
+      17,
+      40
+     ],
+     "rgb": [
+      79,
+      117,
+      139
+     ],
+     "hex": "#4F758B"
     }
    ],
    "areasTitulo": "Colores por área",
@@ -371,7 +390,8 @@
       70,
       58
      ],
-     "hex": "#28463A"
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
     }
    ],
    "complementarios": [
@@ -547,7 +567,8 @@
       70,
       58
      ],
-     "hex": "#28463A"
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
     }
    ],
    "complementarios": [
@@ -565,7 +586,7 @@
       165,
       199
      ],
-     "hex": "#00A5C7"
+     "hex": "#00A5C8"
     },
     {
      "nombre": "Violeta",
@@ -723,6 +744,381 @@
      "hex": "#9FCBC7"
     }
    ]
+  },
+  {
+   "id": "et",
+   "nombre": "Experiencia Tomasina",
+   "sigla": "ET",
+   "corporativos": [
+    {
+     "nombre": "Verde corporativo",
+     "pantone": "3308 C",
+     "cmyk": [
+      100,
+      0,
+      60,
+      72
+     ],
+     "rgb": [
+      40,
+      70,
+      58
+     ],
+     "hex": "#284639",
+     "nota": "HEX oficial del brandbook y del manual de Experiencia Tomasina. Su RGB (40, 70, 58) equivale a #28463A: la diferencia no se nota."
+    }
+   ],
+   "complementarios": [
+    {
+     "nombre": "Verde complementario",
+     "pantone": "361 C",
+     "cmyk": [
+      80,
+      0,
+      100,
+      0
+     ],
+     "rgb": [
+      13,
+      177,
+      75
+     ],
+     "hex": "#0DB14B"
+    },
+    {
+     "nombre": "Beige",
+     "pantone": null,
+     "cmyk": [
+      18,
+      3,
+      21,
+      0
+     ],
+     "rgb": [
+      217,
+      215,
+      204
+     ],
+     "hex": "#D9D7CC"
+    },
+    {
+     "nombre": "Negro",
+     "pantone": null,
+     "cmyk": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "rgb": [
+      0,
+      0,
+      0
+     ],
+     "hex": "#000000"
+    },
+    {
+     "nombre": "Amarillo ruta",
+     "pantone": null,
+     "cmyk": [
+      0,
+      7,
+      94,
+      3
+     ],
+     "rgb": [
+      247,
+      227,
+      52
+     ],
+     "hex": "#F7E334"
+    },
+    {
+     "nombre": "Verde agua ruta",
+     "pantone": null,
+     "cmyk": [
+      98,
+      0,
+      59,
+      0
+     ],
+     "rgb": [
+      0,
+      150,
+      135
+     ],
+     "hex": "#009687"
+    },
+    {
+     "nombre": "Lima ruta",
+     "pantone": null,
+     "cmyk": [
+      26,
+      1,
+      100,
+      10
+     ],
+     "rgb": [
+      195,
+      199,
+      36
+     ],
+     "hex": "#C3C724"
+    },
+    {
+     "nombre": "Celeste ruta",
+     "pantone": null,
+     "cmyk": [
+      85,
+      11,
+      17,
+      0
+     ],
+     "rgb": [
+      78,
+      159,
+      197
+     ],
+     "hex": "#4E9FC5"
+    },
+    {
+     "nombre": "Gris azul claro",
+     "pantone": null,
+     "cmyk": [
+      10,
+      1,
+      0,
+      18
+     ],
+     "rgb": [
+      207,
+      213,
+      222
+     ],
+     "hex": "#CFD5DE"
+    },
+    {
+     "nombre": "Gris verdoso claro",
+     "pantone": null,
+     "cmyk": [
+      17,
+      0,
+      6,
+      19
+     ],
+     "rgb": [
+      193,
+      205,
+      210
+     ],
+     "hex": "#C1CDD2"
+    },
+    {
+     "nombre": "Gris medio",
+     "pantone": null,
+     "cmyk": [
+      13,
+      0,
+      5,
+      41
+     ],
+     "rgb": [
+      157,
+      162,
+      168
+     ],
+     "hex": "#9DA2A8"
+    }
+   ],
+   "areasTitulo": "Colores de ilustraciones",
+   "areas": [
+    {
+     "nombre": "Ilustración",
+     "hex": "#EE2334",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#36B33F",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#DFBAAC",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#ACC913",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#D9C0D7",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#9C6B29",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#C1CAEB",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#E59B27",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#F9C2BB",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#DF4A20",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#E9D07C",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#C3A45F",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#D8561C",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#BFBF9C",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#A7ADCA",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#36A17D",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#DEAACE",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#499CDB",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#99CF2F",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#B1C8C7",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#2AA8CB",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#D27135",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#F7DE11",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#05AA90",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#705B87",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#D3A360",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#6777AA",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#BEB16E",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#F0BD9A",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#828A78",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#C2ACC0",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#FDE6B3",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#F8D788",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#AC8836",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#8D9A9A",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#828CA2",
+     "muestreado": true
+    },
+    {
+     "nombre": "Ilustración",
+     "hex": "#8E88AC",
+     "muestreado": true
+    }
+   ],
+   "notaAreas": "El manual no da códigos para los colores de ilustraciones: se muestrearon de la imagen del PDF y son aproximados."
   }
  ],
  "tamanoMinimo": {
@@ -908,5 +1304,68 @@
     }
    }
   ]
+ },
+ "paletas": {
+  "marcas": [
+   {
+    "id": "st",
+    "nombre": "ST",
+    "instituciones": [
+     "st",
+     "ust",
+     "ip",
+     "cft",
+     "ip-cft"
+    ],
+    "descripcion": "Paraguas: todos los colores de UST, IP y CFT",
+    "extra": "áreas y facultades"
+   },
+   {
+    "id": "ust",
+    "nombre": "UST",
+    "instituciones": [
+     "ust"
+    ],
+    "extra": "facultades"
+   },
+   {
+    "id": "ip",
+    "nombre": "IP",
+    "instituciones": [
+     "ip"
+    ],
+    "extra": "áreas"
+   },
+   {
+    "id": "cft",
+    "nombre": "CFT",
+    "instituciones": [
+     "cft"
+    ],
+    "extra": "áreas"
+   },
+   {
+    "id": "et",
+    "nombre": "Exp. Tomasina",
+    "instituciones": [
+     "et"
+    ],
+    "extra": "colores de ilustraciones"
+   }
+  ],
+  "ancla": "#284639",
+  "proporciones": {
+   "4": [
+    60,
+    20,
+    15,
+    5
+   ],
+   "3": [
+    60,
+    30,
+    10
+   ]
+  }
  }
 }

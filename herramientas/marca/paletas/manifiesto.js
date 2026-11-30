@@ -1,10 +1,10 @@
 export default {
   id: 'paletas',
   nombre: 'Generador de paletas',
-  descripcion: 'Escalas, armonías y paletas para gráficos a partir de los colores de marca, con contraste verificado.',
+  descripcion: 'Paletas de ST, UST, IP, CFT y Experiencia Tomasina: estrictas, libres, inspiradas o continuas, con vista previa y revisión de accesibilidad.',
   categoria: 'marca',
   icono: 'paleta',
-  etiquetas: ['colores', 'escala', 'contraste', 'wcag', 'gráficos', 'css', 'powerpoint'],
+  etiquetas: ['colores', 'paleta', 'escala', 'degradado', 'armonía', 'contraste', 'daltonismo', 'gráficos', 'experiencia tomasina', 'ust', 'ip', 'cft', 'css', 'powerpoint'],
   tipo: 'modulo',
   modulo: 'herramienta.js',
   responsable: 'Vicente',

@@ -7,7 +7,7 @@
 
 export const SITIO = {
   nombre: 'dae.bot',
-  version: '0.03', // subir en cada actualización y anotar el cambio en CHANGELOG.md
+  version: '0.04', // subir en cada actualización y anotar el cambio en CHANGELOG.md
   titulo: 'Herramientas de la DAE',
   bajada: 'Reportes, presupuesto, marca y calculadoras para el trabajo diario del equipo. Sin instalar nada.',
   equipo: 'DAE Nacional · Santo Tomás',

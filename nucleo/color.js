@@ -90,3 +90,37 @@ export function contraste(a, b) {
 export function tintaSobre(hex) {
   return contraste(hex, '#ffffff') >= contraste(hex, '#111111') ? '#ffffff' : '#111111';
 }
+
+/** HEX → [L, a, b] en OKLab. */
+export function hexAOklab(hex) {
+  return linealAOklab(hexARgb(hex).map(aLineal));
+}
+
+/** OKLab → HEX (ajustado a la gama sRGB conservando luz y tono). */
+export function oklabAHex(L, a, b) {
+  let h = (Math.atan2(b, a) * 180) / Math.PI;
+  if (h < 0) h += 360;
+  return oklchAHex(L, Math.hypot(a, b), h);
+}
+
+/** Distancia perceptual entre dos colores (OKLab). Bajo 0,05 cuesta distinguirlos. */
+export function distancia(x, y) {
+  const a = hexAOklab(x), b = hexAOklab(y);
+  return Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+}
+
+// Simulación de daltonismo (Viénot, Brettel y Mollon, 1999) sobre RGB lineal.
+const DALTONISMO = {
+  protanopia: [[0.11238, 0.88762, 0], [0.11238, 0.88762, 0], [0.00401, -0.00401, 1]],
+  deuteranopia: [[0.29275, 0.70725, 0], [0.29275, 0.70725, 0], [-0.02234, 0.02234, 1]],
+};
+
+/** Cómo vería el color una persona con protanopia o deuteranopia. */
+export function simularDaltonismo(hex, tipo) {
+  const m = DALTONISMO[tipo];
+  const [r, g, b] = hexARgb(hex).map(aLineal);
+  return '#' + m
+    .map((f) => f[0] * r + f[1] * g + f[2] * b)
+    .map((v) => Math.round(Math.min(Math.max(aSrgb(Math.min(Math.max(v, 0), 1)), 0), 1) * 255).toString(16).padStart(2, '0'))
+    .join('');
+}

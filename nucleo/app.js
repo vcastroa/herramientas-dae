@@ -12,6 +12,7 @@ const estado = {
   marca: null,
   desmontar: null,
   archivo: null, // archivo soltado en el inicio, para entregarlo a la herramienta
+  turno: 0,
 };
 
 // ---------------------------------------------------------------- arranque
@@ -183,6 +184,7 @@ function conectarMenuMovil() {
 
 // ---------------------------------------------------------------- enrutador
 async function enrutar() {
+  const turno = ++estado.turno; // si llega otra navegación mientras esta carga, gana la última
   if (estado.desmontar) {
     try { estado.desmontar(); } catch (e) { console.error(e); }
     estado.desmontar = null;
@@ -194,11 +196,14 @@ async function enrutar() {
   cerrarMenuMovil();
   window.scrollTo(0, 0);
 
-  const [seccion, id] = location.hash.replace(/^#\/?/, '').split('/');
+  // La ruta puede traer parámetros: #/h/paletas?m=ust&c=284639,B7BF10
+  const [ruta, consulta = ''] = location.hash.replace(/^#\/?/, '').split('?');
+  const [seccion, id] = ruta.split('/');
+  const parametros = new URLSearchParams(consulta);
   if (seccion === 'h') {
     marcarActivo(id);
     const h = estado.herramientas.find((x) => x.id === id);
-    return h ? mostrarHerramienta(h) : mostrarNoEncontrada();
+    return h ? mostrarHerramienta(h, parametros, turno) : mostrarNoEncontrada();
   }
   if (seccion === 'acerca') { marcarActivo('acerca'); return mostrarAcerca(); }
   marcarActivo('inicio');
@@ -210,7 +215,7 @@ function ponerTitulo(...contenido) {
 }
 
 // ---------------------------------------------------------------- vista: herramienta
-async function mostrarHerramienta(h) {
+async function mostrarHerramienta(h, parametros = new URLSearchParams(), turno = estado.turno) {
   const cat = CATEGORIAS.find((c) => c.id === h.categoria);
   document.title = `${h.nombre} · ${SITIO.nombre}`;
   ponerTitulo(
@@ -236,12 +241,15 @@ async function mostrarHerramienta(h) {
     }
     // Herramienta nativa: módulo con función montar(contenedor, ctx).
     const mod = await import(new URL(h.modulo || 'herramienta.js', h.base).href);
+    if (turno !== estado.turno) return; // el usuario ya navegó a otra parte
     const contenedor = el('div', { class: 'herr-raiz' });
     vista.append(contenedor);
     const ctx = {
       marca: estado.marca,
       herramienta: h,
       archivo: estado.archivo,
+      parametros, // parámetros de la URL (para enlaces compartibles)
+      enlace: (params) => `${location.href.split('#')[0]}#/h/${h.id}${params ? '?' + params : ''}`,
       recurso: (ruta) => new URL(ruta, RAIZ).href, // ruta relativa a la raíz del sitio
       local: (ruta) => new URL(ruta, h.base).href, // ruta relativa a la carpeta de la herramienta
     };

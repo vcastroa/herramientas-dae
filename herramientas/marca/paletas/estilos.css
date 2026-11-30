@@ -1,5 +1,5 @@
 /* Estilos propios del generador de paletas */
-.pal-chips { display: flex; flex-direction: column; gap: 4px; }
+.pal-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 4px; }
 .pal-chip {
   display: flex; align-items: center; gap: 10px; text-align: left;
   padding: 6px 8px; border: 1px solid transparent; border-radius: 8px;

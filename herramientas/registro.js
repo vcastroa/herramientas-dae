@@ -24,10 +24,11 @@ export const CATEGORIAS = [
 
 // Rutas (relativas a esta carpeta) de cada herramienta. El orden define el menú.
 export const HERRAMIENTAS = [
-  'marca/paletas',
   'marca/logos',
+  'marca/guia',
+  'marca/paletas',
   'calculadoras/dias-compensatorios',
 ];
 
 // Ids que aparecen como destacadas en el inicio.
-export const DESTACADAS = ['dias-compensatorios', 'paletas', 'logos'];
+export const DESTACADAS = ['logos', 'guia-marca', 'dias-compensatorios'];

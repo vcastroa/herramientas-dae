@@ -14,13 +14,14 @@ nucleo/
   color.js                 Conversión de color (OKLCH) y contraste WCAG
   marca.js                 Lee marca/marca.json y aplica el color primario al sitio
 marca/
-  marca.json               ÚNICA fuente de colores, tipografías, logos y normas
-  logos/                   Archivos de logo (SVG o PNG)
+  marca.json               ÚNICA fuente de colores, tipografías, logos y normas (del brandbook 2020)
+  logos/                   Logos oficiales en SVG (vectoriales, recortados, fondo transparente)
 herramientas/
   registro.js              Lista de herramientas y categorías  ← se edita al agregar una
   <categoría>/<id>/        Una carpeta por herramienta, con su manifiesto.js
 docs/
-  AGREGAR-HERRAMIENTA.md   Guía paso a paso
+  AGREGAR-HERRAMIENTA.md   Guía paso a paso para sumar herramientas
+  ACTUALIZAR-EN-GITHUB.md  Cómo subir versiones nuevas o hacer cambios chicos
 ```
 
 Hay dos tipos de herramienta:
@@ -50,10 +51,27 @@ El sitio lleva `noindex` para que no aparezca en buscadores, pero cualquiera con
 
 | Quiero… | Edito… |
 |---|---|
-| Cambiar colores o normas de marca | `marca/marca.json` |
-| Agregar o reemplazar un logo | Copio el archivo a `marca/logos/` y lo agrego a `logos` en `marca/marca.json` |
+| Cambiar los colores de la interfaz del sitio | `estilos/base.css` (bloques `data-tema="claro"` y `"oscuro"`) |
+| Corregir un color institucional, de área o de facultad | `marca/marca.json` → `instituciones` |
+| Agregar o reemplazar un logo | Copio el SVG a `marca/logos/` y lo agrego a `logos` en `marca/marca.json` |
+| Cambiar una norma o texto de la guía | `marca/marca.json` → `normas`, `usosIncorrectos`, `tipografias` |
+| Enlazar el brandbook en PDF | Subo el PDF, por ejemplo `marca/brandbook.pdf`, y pongo esa ruta en `brandbook` en `marca/marca.json` |
 | Agregar una herramienta | `herramientas/<categoría>/<id>/` + una línea en `herramientas/registro.js` |
 | Destacar una herramienta en el inicio | `DESTACADAS` en `herramientas/registro.js` |
-| Cambiar el contacto del sitio | `SITIO.contacto` en `herramientas/registro.js` |
+| Cambiar el color de una categoría | `color` (1, 2 o 3) en `CATEGORIAS` de `herramientas/registro.js` |
 
-Todo esto se puede editar desde la web de GitHub (ícono del lápiz), sin instalar nada. Pages publica los cambios en uno o dos minutos.
+Cómo publicar estos cambios: `docs/ACTUALIZAR-EN-GITHUB.md`.
+
+### Formato de un logo en `marca.json`
+
+```json
+{ "id": "ust-vertical-calado", "institucion": "ust", "submarca": "institucional",
+  "orientacion": "vertical", "version": "calado",
+  "archivo": "marca/logos/ust-vertical-calado.svg", "modulo": 0.17 }
+```
+
+- `version`: `color` (fondos claros), `calado` (blanco, para fondos oscuros o de color) o `negro` (una tinta).
+- `submarca`: `institucional` o `dae`.
+- `modulo`: tamaño del área autónoma como fracción de la altura del logo. Es una medición aproximada de la altura de la S del logotipo; se puede ajustar.
+
+Los SVG se obtuvieron de los PDF vectoriales de la carpeta oficial *LOGOS_CORPORATIVOS_ST* y *LOGOS DAE_2020*: no fueron redibujados.
